@@ -1,0 +1,17 @@
+{
+  "name": "The Cabinet — Fragrance Selector",
+  "short_name": "The Cabinet",
+  "description": "A decisive fragrance selector and researched guide to an 11-bottle collection. Offline, phone-first.",
+  "id": "/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F0B06",
+  "theme_color": "#141009",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
