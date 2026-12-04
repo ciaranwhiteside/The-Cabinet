@@ -8,9 +8,18 @@ You tell it where you're going, what the weather's like and how loud you want to
 
 It's set up for my own 11 bottles. Have a nosey, or fork it and fill it with yours.
 
+<p>
+  <img src="screenshots/select.png" width="200" alt="Picking an occasion, weather and projection">
+  <img src="screenshots/verdict.png" width="200" alt="The verdict: one bottle, a match score and the reasons">
+  <img src="screenshots/profile.png" width="200" alt="A bottle's full profile: notes, accords and weather window">
+  <img src="screenshots/cabinet.png" width="200" alt="The full collection, sortable">
+</p>
+
+![On desktop the choices and the verdict sit side by side](screenshots/desktop.png)
+
 ## What's in it
 
-- **The picker:** choose an occasion (office, date, gym, night out…), the weather (cold to hot) and how much projection you want (skin scent to beast mode). You get one pick with a match score, the reasons, and a few runners-up.
+- **The picker:** choose an occasion (office, date, gym, night out…), the weather (cold to hot) and how much projection you want (one spray to beast mode). You get one pick with a match score, the reasons behind it, and the runners-up. It remembers your last picks.
 - **The collection:** every bottle with its notes, accords, a little scent-profile chart, the weather it suits and when to wear it.
 - **Works offline:** add it to your home screen and it runs like an app, no signal needed.
 
@@ -44,7 +53,7 @@ No build step and no dependencies. The whole thing is one `index.html`, plus a s
 
 3. Turn on GitHub Pages (Settings → Pages → deploy from `main`) and you're done.
 
-When you change anything, bump `CACHE` in `sw.js` (`cabinet-v1` → `cabinet-v2`) so phones that already have it pick up the new version.
+Phones that already have it installed pick up page changes on their next visit with signal. If you change the icons or manifest, bump `CACHE` in `sw.js` (`cabinet-v2` → `cabinet-v3`) so those refresh too.
 
 To run it locally, serve the folder with something like `npx serve` or `python -m http.server`. The offline bit only works over http, not when you open the file directly.
 
